@@ -2,7 +2,7 @@
 
 Upload your resume, type the roles you want, and get live remote jobs ranked by how well you fit, plus a short plan of which skills to learn next.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](PASTE_YOUR_COLAB_LINK)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1aS4K0u0I_JqgZXVgBa22QKH0cAgKXtKX#scrollTo=9uznFl_O9MC5)
 
 ## What it does
 1. **Fetches jobs** for your chosen roles from the Himalayas job API and cleans the listings (HTML removal, deduplication, senior roles and mismatched titles filtered out).
